@@ -7,7 +7,7 @@
     "build": "ng build",
     "watch": "ng build --watch --configuration development",
     "test": "ng test",
-    "serve:ssr:FleetAuto": "node dist/FleetAuto/server/server.mjs"
+    "serve:ssr:Fleet-Auto": "node dist/Fleet-Auto/server/server.mjs"
   },
   "private": true,
   "packageManager": "npm@11.8.0",

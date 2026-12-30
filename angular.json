@@ -6,11 +6,18 @@
   },
   "newProjectRoot": "projects",
   "projects": {
-    "FleetAuto": {
+    "Fleet-Auto": {
       "projectType": "application",
       "schematics": {
         "@schematics/angular:component": {
-          "style": "scss"
+          "style": "scss",
+          "standalone": false
+        },
+        "@schematics/angular:directive": {
+          "standalone": false
+        },
+        "@schematics/angular:pipe": {
+          "standalone": false
         }
       },
       "root": "",
@@ -69,10 +76,10 @@
           "builder": "@angular/build:dev-server",
           "configurations": {
             "production": {
-              "buildTarget": "FleetAuto:build:production"
+              "buildTarget": "Fleet-Auto:build:production"
             },
             "development": {
-              "buildTarget": "FleetAuto:build:development"
+              "buildTarget": "Fleet-Auto:build:development"
             }
           },
           "defaultConfiguration": "development"

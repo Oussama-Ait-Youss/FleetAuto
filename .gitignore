@@ -12,9 +12,7 @@ npm-debug.log
 yarn-error.log
 
 # IDEs and editors
-.vscode/
 .idea/
-.env
 .project
 .classpath
 .c9/
