@@ -1,0 +1,19 @@
+<p>vehicle-list works!</p>
+
+
+@if (loading) {
+  <p>loading vehicles...</p>
+
+}
+@if (error) {
+  <p>{{ error }}</p>
+
+}
+
+
+<h3>Vehicles : </h3>
+@for (vehicle of vehicles; track vehicle.id) {
+        <p>id : {{vehicle.id}}</p>
+        <p>brand : {{vehicle.brand}}</p>
+        <p>model : {{vehicle.model}}</p>
+}
